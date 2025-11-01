@@ -1,0 +1,12 @@
+{
+  "day": 1,
+  "date": "2025-11-01",
+  "topic": "Nature of Scientific Inquiry, Engineering Research vs. Review Papers",
+  "commit_messages": [
+    "docs(Day-01): outline scientific inquiry and paper types",
+    "feat(Day-01): add research_helper.py for scientific inquiry and paper types",
+    "docs(Day-01): add checklists and templates for scientific inquiry and paper types",
+    "chore(Day-01): add metadata and usage examples for scientific inquiry and paper types",
+    "docs(Day-01): polish exercises and review scientific inquiry and paper types"
+  ]
+}
