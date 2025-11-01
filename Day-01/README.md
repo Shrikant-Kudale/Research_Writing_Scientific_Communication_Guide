@@ -66,3 +66,5 @@ print(bool(re.search(r"\bwe (propose|evaluate)\b", abstract.lower())))  # True
 - Next: Day 02 - Identifying a Research Gap & Formulating Testable Research Questions
 
 > Revision note (2025-11-01, pass 1): clarified wording and examples.
+
+> Revision note (2025-11-01, pass 2): tightened the checklist and exercises.
