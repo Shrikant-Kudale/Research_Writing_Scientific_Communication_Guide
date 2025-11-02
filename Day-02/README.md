@@ -68,3 +68,5 @@ print(dict(grid))  # {'CNN': {'MNIST'}}
 - Next: Day 03 - Academic Search Strategies — Boolean Queries, Google Scholar, IEEE Xplore & arXiv
 
 > Revision note (2025-11-02, pass 1): clarified wording and examples.
+
+> Revision note (2025-11-02, pass 2): tightened the checklist and exercises.
