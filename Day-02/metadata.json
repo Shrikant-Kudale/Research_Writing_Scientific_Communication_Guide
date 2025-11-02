@@ -1,0 +1,12 @@
+{
+  "day": 2,
+  "date": "2025-11-02",
+  "topic": "Identifying a Research Gap & Formulating Testable Research Questions",
+  "commit_messages": [
+    "docs(Day-02): outline research gaps and research questions",
+    "feat(Day-02): add research_helper.py for research gaps and research questions",
+    "docs(Day-02): add checklists and templates for research gaps and research questions",
+    "chore(Day-02): add metadata and usage examples for research gaps and research questions",
+    "docs(Day-02): polish exercises and review research gaps and research questions"
+  ]
+}
