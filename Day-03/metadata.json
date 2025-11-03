@@ -1,0 +1,12 @@
+{
+  "day": 3,
+  "date": "2025-11-03",
+  "topic": "Academic Search Strategies — Boolean Queries, Google Scholar, IEEE Xplore & arXiv",
+  "commit_messages": [
+    "docs(Day-03): outline academic search strategies",
+    "feat(Day-03): add research_helper.py for academic search strategies",
+    "docs(Day-03): add checklists and templates for academic search strategies",
+    "chore(Day-03): add metadata and usage examples for academic search strategies",
+    "docs(Day-03): polish exercises and review academic search strategies"
+  ]
+}
