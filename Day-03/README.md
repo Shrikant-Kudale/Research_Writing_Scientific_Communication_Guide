@@ -63,3 +63,5 @@ print(json.dumps(log, indent=2))
 
 - Previous: Day 02 - Identifying a Research Gap & Formulating Testable Research Questions
 - Next: Day 04 - How to Read a Research Paper Efficiently (Keshav's Three-Pass Method)
+
+> Revision note (2025-11-03, pass 1): clarified wording and examples.
