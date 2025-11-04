@@ -65,3 +65,5 @@ print(st.mean(minutes))  # average time per pass
 
 - Previous: Day 03 - Academic Search Strategies — Boolean Queries, Google Scholar, IEEE Xplore & arXiv
 - Next: Day 05 - Conducting a Systematic Literature Review & PRISMA Flow Diagrams
+
+> Revision note (2025-11-04, pass 1): clarified wording and examples.
