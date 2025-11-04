@@ -67,3 +67,5 @@ print(st.mean(minutes))  # average time per pass
 - Next: Day 05 - Conducting a Systematic Literature Review & PRISMA Flow Diagrams
 
 > Revision note (2025-11-04, pass 1): clarified wording and examples.
+
+> Revision note (2025-11-04, pass 2): tightened the checklist and exercises.
