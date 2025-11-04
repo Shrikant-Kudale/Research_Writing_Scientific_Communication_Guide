@@ -1,0 +1,12 @@
+{
+  "day": 4,
+  "date": "2025-11-04",
+  "topic": "How to Read a Research Paper Efficiently (Keshav's Three-Pass Method)",
+  "commit_messages": [
+    "docs(Day-04): outline efficient paper reading (three-pass)",
+    "feat(Day-04): add research_helper.py for efficient paper reading (three-pass)",
+    "docs(Day-04): add checklists and templates for efficient paper reading (three-pass)",
+    "chore(Day-04): add metadata and usage examples for efficient paper reading (three-pass)",
+    "docs(Day-04): polish exercises and review efficient paper reading (three-pass)"
+  ]
+}
