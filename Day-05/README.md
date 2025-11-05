@@ -62,3 +62,5 @@ print(rows[0]["decision"])
 
 - Previous: Day 04 - How to Read a Research Paper Efficiently (Keshav's Three-Pass Method)
 - Next: Day 06 - Literature Synthesis Matrices — Comparing Baselines, Datasets & Limitations
+
+> Revision note (2025-11-05, pass 1): clarified wording and examples.
