@@ -1,0 +1,12 @@
+{
+  "day": 6,
+  "date": "2025-11-06",
+  "topic": "Literature Synthesis Matrices — Comparing Baselines, Datasets & Limitations",
+  "commit_messages": [
+    "docs(Day-06): outline literature synthesis matrices",
+    "feat(Day-06): add research_helper.py for literature synthesis matrices",
+    "docs(Day-06): add checklists and templates for literature synthesis matrices",
+    "chore(Day-06): add metadata and usage examples for literature synthesis matrices",
+    "docs(Day-06): polish exercises and review literature synthesis matrices"
+  ]
+}
