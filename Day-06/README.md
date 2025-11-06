@@ -63,3 +63,5 @@ w.writerow(["key", "method"]); w.writerow(["a2023", "CNN"])
 
 - Previous: Day 05 - Conducting a Systematic Literature Review & PRISMA Flow Diagrams
 - Next: Day 07 - The IMRaD Structure — Introduction, Methods, Results & Discussion
+
+> Revision note (2025-11-06, pass 1): clarified wording and examples.
