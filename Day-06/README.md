@@ -67,3 +67,5 @@ w.writerow(["key", "method"]); w.writerow(["a2023", "CNN"])
 > Revision note (2025-11-06, pass 1): clarified wording and examples.
 
 > Revision note (2025-11-06, pass 2): tightened the checklist and exercises.
+
+> Revision note (2025-11-06, pass 3): added a usage reminder for the helper script.
