@@ -1,0 +1,12 @@
+{
+  "day": 7,
+  "date": "2025-11-07",
+  "topic": "The IMRaD Structure — Introduction, Methods, Results & Discussion",
+  "commit_messages": [
+    "docs(Day-07): outline IMRaD structure",
+    "feat(Day-07): add research_helper.py for IMRaD structure",
+    "docs(Day-07): add checklists and templates for IMRaD structure",
+    "chore(Day-07): add metadata and usage examples for IMRaD structure",
+    "docs(Day-07): polish exercises and review IMRaD structure"
+  ]
+}
