@@ -70,3 +70,5 @@ print(re.findall(r"^\d+\s+(\w+)", text, re.M))
 > Revision note (2025-11-07, pass 2): tightened the checklist and exercises.
 
 > Revision note (2025-11-07, pass 3): added a usage reminder for the helper script.
+
+> Revision note (2025-11-07, pass 4): proofread the guide and fixed small typos.
