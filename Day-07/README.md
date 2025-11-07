@@ -64,3 +64,5 @@ print(re.findall(r"^\d+\s+(\w+)", text, re.M))
 
 - Previous: Day 06 - Literature Synthesis Matrices — Comparing Baselines, Datasets & Limitations
 - Next: Day 08 - Crafting Informative Paper Titles, Keywords & Structured Abstracts
+
+> Revision note (2025-11-07, pass 1): clarified wording and examples.
