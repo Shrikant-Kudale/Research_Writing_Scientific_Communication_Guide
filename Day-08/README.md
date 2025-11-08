@@ -76,3 +76,5 @@ print(Counter("edge latency edge".split()).most_common(1))
 > Revision note (2025-11-08, pass 5): improved the structure of the examples.
 
 > Revision note (2025-11-08, pass 6): re-read the day against the curriculum outline.
+
+> Revision note (2025-11-08, pass 7): clarified wording and examples.
