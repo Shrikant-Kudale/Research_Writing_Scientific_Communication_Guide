@@ -64,3 +64,5 @@ print(Counter("edge latency edge".split()).most_common(1))
 
 - Previous: Day 07 - The IMRaD Structure — Introduction, Methods, Results & Discussion
 - Next: Day 09 - Writing a Compelling Introduction (CARS — Create a Research Space Model)
+
+> Revision note (2025-11-08, pass 1): clarified wording and examples.
