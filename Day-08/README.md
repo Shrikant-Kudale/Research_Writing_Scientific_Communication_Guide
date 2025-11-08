@@ -66,3 +66,5 @@ print(Counter("edge latency edge".split()).most_common(1))
 - Next: Day 09 - Writing a Compelling Introduction (CARS — Create a Research Space Model)
 
 > Revision note (2025-11-08, pass 1): clarified wording and examples.
+
+> Revision note (2025-11-08, pass 2): tightened the checklist and exercises.
