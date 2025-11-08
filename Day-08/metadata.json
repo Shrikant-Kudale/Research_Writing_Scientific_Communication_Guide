@@ -1,0 +1,12 @@
+{
+  "day": 8,
+  "date": "2025-11-08",
+  "topic": "Crafting Informative Paper Titles, Keywords & Structured Abstracts",
+  "commit_messages": [
+    "docs(Day-08): outline titles, keywords and abstracts",
+    "feat(Day-08): add research_helper.py for titles, keywords and abstracts",
+    "docs(Day-08): add checklists and templates for titles, keywords and abstracts",
+    "chore(Day-08): add metadata and usage examples for titles, keywords and abstracts",
+    "docs(Day-08): polish exercises and review titles, keywords and abstracts"
+  ]
+}
