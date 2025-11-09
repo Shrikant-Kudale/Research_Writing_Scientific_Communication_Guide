@@ -1,0 +1,12 @@
+{
+  "day": 9,
+  "date": "2025-11-09",
+  "topic": "Writing a Compelling Introduction (CARS — Create a Research Space Model)",
+  "commit_messages": [
+    "docs(Day-09): outline CARS introductions",
+    "feat(Day-09): add research_helper.py for CARS introductions",
+    "docs(Day-09): add checklists and templates for CARS introductions",
+    "chore(Day-09): add metadata and usage examples for CARS introductions",
+    "docs(Day-09): polish exercises and review CARS introductions"
+  ]
+}
