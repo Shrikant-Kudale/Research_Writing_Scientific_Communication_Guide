@@ -69,3 +69,5 @@ print(bool(re.match(r"^However", s)))
 > Revision note (2025-11-09, pass 3): added a usage reminder for the helper script.
 
 > Revision note (2025-11-09, pass 4): proofread the guide and fixed small typos.
+
+> Revision note (2025-11-09, pass 5): improved the structure of the examples.
