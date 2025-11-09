@@ -63,3 +63,5 @@ print(bool(re.match(r"^However", s)))
 - Next: Day 10 - Writing the Methodology Section for Experimental Reproducibility
 
 > Revision note (2025-11-09, pass 1): clarified wording and examples.
+
+> Revision note (2025-11-09, pass 2): tightened the checklist and exercises.
