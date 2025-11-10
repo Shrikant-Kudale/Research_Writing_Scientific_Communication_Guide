@@ -64,3 +64,5 @@ print(json.dumps(cfg, sort_keys=True))
 
 - Previous: Day 09 - Writing a Compelling Introduction (CARS — Create a Research Space Model)
 - Next: Day 11 - Presenting Results Objectively — Tables, Error Bars & Statistical Significance
+
+> Revision note (2025-11-10, pass 1): clarified wording and examples.
