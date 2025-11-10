@@ -1,0 +1,12 @@
+{
+  "day": 10,
+  "date": "2025-11-10",
+  "topic": "Writing the Methodology Section for Experimental Reproducibility",
+  "commit_messages": [
+    "docs(Day-10): outline reproducible methodology",
+    "feat(Day-10): add research_helper.py for reproducible methodology",
+    "docs(Day-10): add checklists and templates for reproducible methodology",
+    "chore(Day-10): add metadata and usage examples for reproducible methodology",
+    "docs(Day-10): polish exercises and review reproducible methodology"
+  ]
+}
