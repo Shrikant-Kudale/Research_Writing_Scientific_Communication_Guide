@@ -1,0 +1,12 @@
+{
+  "day": 11,
+  "date": "2025-11-11",
+  "topic": "Presenting Results Objectively — Tables, Error Bars & Statistical Significance",
+  "commit_messages": [
+    "docs(Day-11): outline objective results presentation",
+    "feat(Day-11): add research_helper.py for objective results presentation",
+    "docs(Day-11): add checklists and templates for objective results presentation",
+    "chore(Day-11): add metadata and usage examples for objective results presentation",
+    "docs(Day-11): polish exercises and review objective results presentation"
+  ]
+}
