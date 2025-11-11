@@ -68,3 +68,5 @@ print(round(st.mean(runs), 2), round(st.stdev(runs), 2))
 > Revision note (2025-11-11, pass 3): added a usage reminder for the helper script.
 
 > Revision note (2025-11-11, pass 4): proofread the guide and fixed small typos.
+
+> Revision note (2025-11-11, pass 5): improved the structure of the examples.
