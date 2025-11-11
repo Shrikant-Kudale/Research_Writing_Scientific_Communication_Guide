@@ -60,3 +60,5 @@ print(round(st.mean(runs), 2), round(st.stdev(runs), 2))
 
 - Previous: Day 10 - Writing the Methodology Section for Experimental Reproducibility
 - Next: Day 12 - Writing the Discussion, Limitations & Future Work Sections
+
+> Revision note (2025-11-11, pass 1): clarified wording and examples.
