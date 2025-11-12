@@ -1,0 +1,12 @@
+{
+  "day": 12,
+  "date": "2025-11-12",
+  "topic": "Writing the Discussion, Limitations & Future Work Sections",
+  "commit_messages": [
+    "docs(Day-12): outline discussion, limitations and future work",
+    "feat(Day-12): add research_helper.py for discussion, limitations and future work",
+    "docs(Day-12): add checklists and templates for discussion, limitations and future work",
+    "chore(Day-12): add metadata and usage examples for discussion, limitations and future work",
+    "docs(Day-12): polish exercises and review discussion, limitations and future work"
+  ]
+}
