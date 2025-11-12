@@ -62,3 +62,5 @@ print(re.findall(r"\b(always|never|prove)\b", "This proves it always works"))
 - Next: Day 13 - Academic Tone, Conciseness, Active vs. Passive Voice & Readability Metrics (Flesch-Kincaid)
 
 > Revision note (2025-11-12, pass 1): clarified wording and examples.
+
+> Revision note (2025-11-12, pass 2): tightened the checklist and exercises.
