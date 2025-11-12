@@ -60,3 +60,5 @@ print(re.findall(r"\b(always|never|prove)\b", "This proves it always works"))
 
 - Previous: Day 11 - Presenting Results Objectively — Tables, Error Bars & Statistical Significance
 - Next: Day 13 - Academic Tone, Conciseness, Active vs. Passive Voice & Readability Metrics (Flesch-Kincaid)
+
+> Revision note (2025-11-12, pass 1): clarified wording and examples.
