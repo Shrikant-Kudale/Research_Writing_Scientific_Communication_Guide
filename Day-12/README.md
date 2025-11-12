@@ -68,3 +68,5 @@ print(re.findall(r"\b(always|never|prove)\b", "This proves it always works"))
 > Revision note (2025-11-12, pass 3): added a usage reminder for the helper script.
 
 > Revision note (2025-11-12, pass 4): proofread the guide and fixed small typos.
+
+> Revision note (2025-11-12, pass 5): improved the structure of the examples.
