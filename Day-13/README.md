@@ -70,3 +70,5 @@ print(len(re.findall(r"[.!?]+", "One. Two! Three?")))  # 3 sentences
 > Revision note (2025-11-13, pass 4): proofread the guide and fixed small typos.
 
 > Revision note (2025-11-13, pass 5): improved the structure of the examples.
+
+> Revision note (2025-11-13, pass 6): re-read the day against the curriculum outline.
