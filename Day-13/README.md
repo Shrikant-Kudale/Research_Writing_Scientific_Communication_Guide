@@ -60,3 +60,5 @@ print(len(re.findall(r"[.!?]+", "One. Two! Three?")))  # 3 sentences
 
 - Previous: Day 12 - Writing the Discussion, Limitations & Future Work Sections
 - Next: Day 14 - Citation Styles — IEEE Numeric vs. APA Author-Date Rules
+
+> Revision note (2025-11-13, pass 1): clarified wording and examples.
