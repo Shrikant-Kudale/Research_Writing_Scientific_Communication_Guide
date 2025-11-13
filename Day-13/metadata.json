@@ -1,0 +1,12 @@
+{
+  "day": 13,
+  "date": "2025-11-13",
+  "topic": "Academic Tone, Conciseness, Active vs. Passive Voice & Readability Metrics (Flesch-Kincaid)",
+  "commit_messages": [
+    "docs(Day-13): outline academic tone and readability",
+    "feat(Day-13): add research_helper.py for academic tone and readability",
+    "docs(Day-13): add checklists and templates for academic tone and readability",
+    "chore(Day-13): add metadata and usage examples for academic tone and readability",
+    "docs(Day-13): polish exercises and review academic tone and readability"
+  ]
+}
