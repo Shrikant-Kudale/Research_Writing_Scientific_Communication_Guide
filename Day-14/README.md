@@ -62,3 +62,5 @@ print(ref["year"])
 
 - Previous: Day 13 - Academic Tone, Conciseness, Active vs. Passive Voice & Readability Metrics (Flesch-Kincaid)
 - Next: Day 15 - Managing References with BibTeX & Automated `.bib` Validator in Python
+
+> Revision note (2025-11-14, pass 1): clarified wording and examples.
