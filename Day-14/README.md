@@ -64,3 +64,5 @@ print(ref["year"])
 - Next: Day 15 - Managing References with BibTeX & Automated `.bib` Validator in Python
 
 > Revision note (2025-11-14, pass 1): clarified wording and examples.
+
+> Revision note (2025-11-14, pass 2): tightened the checklist and exercises.
