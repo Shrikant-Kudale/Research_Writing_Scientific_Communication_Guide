@@ -1,0 +1,12 @@
+{
+  "day": 14,
+  "date": "2025-11-14",
+  "topic": "Citation Styles — IEEE Numeric vs. APA Author-Date Rules",
+  "commit_messages": [
+    "docs(Day-14): outline citation styles IEEE and APA",
+    "feat(Day-14): add research_helper.py for citation styles IEEE and APA",
+    "docs(Day-14): add checklists and templates for citation styles IEEE and APA",
+    "chore(Day-14): add metadata and usage examples for citation styles IEEE and APA",
+    "docs(Day-14): polish exercises and review citation styles IEEE and APA"
+  ]
+}
