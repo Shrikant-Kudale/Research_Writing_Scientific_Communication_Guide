@@ -68,3 +68,5 @@ print(re.findall(r"@(\w+)\{([^,]+),", "@article{smith2023,"))
 
 - Previous: Day 14 - Citation Styles — IEEE Numeric vs. APA Author-Date Rules
 - Next: Day 16 - Introduction to LaTeX for Scientific Papers (`article`, `IEEEtran` & Sections)
+
+> Revision note (2025-11-15, pass 1): clarified wording and examples.
