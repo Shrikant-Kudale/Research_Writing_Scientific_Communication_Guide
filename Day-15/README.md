@@ -70,3 +70,5 @@ print(re.findall(r"@(\w+)\{([^,]+),", "@article{smith2023,"))
 - Next: Day 16 - Introduction to LaTeX for Scientific Papers (`article`, `IEEEtran` & Sections)
 
 > Revision note (2025-11-15, pass 1): clarified wording and examples.
+
+> Revision note (2025-11-15, pass 2): tightened the checklist and exercises.
