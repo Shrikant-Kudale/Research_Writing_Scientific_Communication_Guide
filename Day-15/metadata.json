@@ -1,0 +1,12 @@
+{
+  "day": 15,
+  "date": "2025-11-15",
+  "topic": "Managing References with BibTeX & Automated `.bib` Validator in Python",
+  "commit_messages": [
+    "docs(Day-15): outline BibTeX management and validation",
+    "feat(Day-15): add research_helper.py for BibTeX management and validation",
+    "docs(Day-15): add checklists and templates for BibTeX management and validation",
+    "chore(Day-15): add metadata and usage examples for BibTeX management and validation",
+    "docs(Day-15): polish exercises and review BibTeX management and validation"
+  ]
+}
