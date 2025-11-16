@@ -1,0 +1,33 @@
+% Minimal IEEE conference paper starter (compile: pdflatex, bibtex, pdflatex x2)
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,graphicx}
+
+\begin{document}
+\title{A Short Title That Names the Method and the Problem}
+\author{\IEEEauthorblockN{Student Name}
+\IEEEauthorblockA{Department of Engineering, University}}
+\maketitle
+
+\begin{abstract}
+Write 150--250 words: background, objective, methods, key numeric result, conclusion.
+\end{abstract}
+
+\begin{IEEEkeywords}
+research writing, LaTeX, reproducibility
+\end{IEEEkeywords}
+
+\section{Introduction}\label{sec:intro}
+State the context, the gap, and the contribution \cite{keshav2007read}.
+
+\section{Methods}\label{sec:methods}
+Describe data, setup and analysis so the work can be repeated.
+
+\section{Results}\label{sec:results}
+Report findings with tables and figures.
+
+\section{Discussion}\label{sec:discussion}
+Interpret results and discuss limitations.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}
