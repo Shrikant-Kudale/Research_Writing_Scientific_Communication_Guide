@@ -72,3 +72,5 @@ print(Template("\\section{$name}").substitute(name="Methods"))
 - Next: Day 17 - Typesetting Mathematical Equations, Algorithms & Tables in LaTeX (`booktabs`)
 
 > Revision note (2025-11-16, pass 1): clarified wording and examples.
+
+> Revision note (2025-11-16, pass 2): tightened the checklist and exercises.
