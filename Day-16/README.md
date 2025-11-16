@@ -78,3 +78,5 @@ print(Template("\\section{$name}").substitute(name="Methods"))
 > Revision note (2025-11-16, pass 3): added a usage reminder for the helper script.
 
 > Revision note (2025-11-16, pass 4): proofread the guide and fixed small typos.
+
+> Revision note (2025-11-16, pass 5): improved the structure of the examples.
