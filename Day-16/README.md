@@ -70,3 +70,5 @@ print(Template("\\section{$name}").substitute(name="Methods"))
 
 - Previous: Day 15 - Managing References with BibTeX & Automated `.bib` Validator in Python
 - Next: Day 17 - Typesetting Mathematical Equations, Algorithms & Tables in LaTeX (`booktabs`)
+
+> Revision note (2025-11-16, pass 1): clarified wording and examples.
