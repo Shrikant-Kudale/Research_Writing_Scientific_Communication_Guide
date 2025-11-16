@@ -1,0 +1,12 @@
+{
+  "day": 16,
+  "date": "2025-11-16",
+  "topic": "Introduction to LaTeX for Scientific Papers (`article`, `IEEEtran` & Sections)",
+  "commit_messages": [
+    "docs(Day-16): outline LaTeX basics for papers",
+    "feat(Day-16): add research_helper.py for LaTeX basics for papers",
+    "docs(Day-16): add checklists and templates for LaTeX basics for papers",
+    "chore(Day-16): add metadata and usage examples for LaTeX basics for papers",
+    "docs(Day-16): polish exercises and review LaTeX basics for papers"
+  ]
+}
