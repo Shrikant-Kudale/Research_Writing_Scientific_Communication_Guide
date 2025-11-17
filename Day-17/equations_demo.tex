@@ -1,0 +1,33 @@
+\documentclass{article}
+\usepackage{amsmath,booktabs,algorithm,algpseudocode}
+\begin{document}
+\section{Demo}
+The mean squared error is defined in Eq.~\eqref{eq:mse}.
+\begin{equation}\label{eq:mse}
+  \mathrm{MSE}=\frac{1}{n}\sum_{i=1}^{n}(y_i-\hat{y}_i)^2
+\end{equation}
+
+\begin{table}[t]\centering
+\caption{Accuracy (\%) on the test set.}\label{tab:acc}
+\begin{tabular}{lcc}
+\toprule
+Method & Acc. & F1 \\
+\midrule
+Baseline & 89.5 & 88.7 \\
+Ours & 91.2 & 90.4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{algorithm}[t]
+\caption{Moving average}
+\begin{algorithmic}[1]
+\Require sequence $x_1,\dots,x_n$, window $w$
+\Ensure smoothed sequence $y$
+\For{$i \gets w$ \textbf{to} $n$}
+  \State $y_i \gets \frac{1}{w}\sum_{j=i-w+1}^{i} x_j$
+\EndFor
+\State \Return $y$
+\end{algorithmic}
+\end{algorithm}
+\end{document}
