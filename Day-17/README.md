@@ -69,3 +69,5 @@ print(" \\\\\n".join(" & ".join(map(str, r)) for r in rows))
 
 - Previous: Day 16 - Introduction to LaTeX for Scientific Papers (`article`, `IEEEtran` & Sections)
 - Next: Day 18 - Python-to-LaTeX Results Table Generator Script (`csv` to `.tex`)
+
+> Revision note (2025-11-17, pass 1): clarified wording and examples.
