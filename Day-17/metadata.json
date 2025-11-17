@@ -1,0 +1,12 @@
+{
+  "day": 17,
+  "date": "2025-11-17",
+  "topic": "Typesetting Mathematical Equations, Algorithms & Tables in LaTeX (`booktabs`)",
+  "commit_messages": [
+    "docs(Day-17): outline LaTeX equations, algorithms and tables",
+    "feat(Day-17): add research_helper.py for LaTeX equations, algorithms and tables",
+    "docs(Day-17): add checklists and templates for LaTeX equations, algorithms and tables",
+    "chore(Day-17): add metadata and usage examples for LaTeX equations, algorithms and tables",
+    "docs(Day-17): polish exercises and review LaTeX equations, algorithms and tables"
+  ]
+}
