@@ -71,3 +71,5 @@ print(" \\\\\n".join(" & ".join(map(str, r)) for r in rows))
 - Next: Day 18 - Python-to-LaTeX Results Table Generator Script (`csv` to `.tex`)
 
 > Revision note (2025-11-17, pass 1): clarified wording and examples.
+
+> Revision note (2025-11-17, pass 2): tightened the checklist and exercises.
