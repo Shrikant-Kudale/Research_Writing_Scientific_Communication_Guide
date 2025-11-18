@@ -61,3 +61,5 @@ for row in csv.reader(io.StringIO("a,b\n1,2")):
 
 - Previous: Day 17 - Typesetting Mathematical Equations, Algorithms & Tables in LaTeX (`booktabs`)
 - Next: Day 19 - Scientific Data Visualization Principles — Colorblind Palettes & Chart Integrity
+
+> Revision note (2025-11-18, pass 1): clarified wording and examples.
