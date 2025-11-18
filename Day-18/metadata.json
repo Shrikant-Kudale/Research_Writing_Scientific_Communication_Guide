@@ -1,0 +1,12 @@
+{
+  "day": 18,
+  "date": "2025-11-18",
+  "topic": "Python-to-LaTeX Results Table Generator Script (`csv` to `.tex`)",
+  "commit_messages": [
+    "docs(Day-18): outline CSV to LaTeX table generator",
+    "feat(Day-18): add research_helper.py for CSV to LaTeX table generator",
+    "docs(Day-18): add checklists and templates for CSV to LaTeX table generator",
+    "chore(Day-18): add metadata and usage examples for CSV to LaTeX table generator",
+    "docs(Day-18): polish exercises and review CSV to LaTeX table generator"
+  ]
+}
