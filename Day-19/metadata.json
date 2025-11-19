@@ -1,0 +1,12 @@
+{
+  "day": 19,
+  "date": "2025-11-19",
+  "topic": "Scientific Data Visualization Principles — Colorblind Palettes & Chart Integrity",
+  "commit_messages": [
+    "docs(Day-19): outline data visualization principles",
+    "feat(Day-19): add research_helper.py for data visualization principles",
+    "docs(Day-19): add checklists and templates for data visualization principles",
+    "chore(Day-19): add metadata and usage examples for data visualization principles",
+    "docs(Day-19): polish exercises and review data visualization principles"
+  ]
+}
