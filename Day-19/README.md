@@ -61,3 +61,5 @@ print(st.median([3, 1, 4, 1, 5]))
 
 - Previous: Day 18 - Python-to-LaTeX Results Table Generator Script (`csv` to `.tex`)
 - Next: Day 20 - Research Ethics, Plagiarism, Self-Plagiarism & Similarity Detection (`difflib`)
+
+> Revision note (2025-11-19, pass 1): clarified wording and examples.
