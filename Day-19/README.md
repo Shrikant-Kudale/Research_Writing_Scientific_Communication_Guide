@@ -65,3 +65,5 @@ print(st.median([3, 1, 4, 1, 5]))
 > Revision note (2025-11-19, pass 1): clarified wording and examples.
 
 > Revision note (2025-11-19, pass 2): tightened the checklist and exercises.
+
+> Revision note (2025-11-19, pass 3): added a usage reminder for the helper script.
