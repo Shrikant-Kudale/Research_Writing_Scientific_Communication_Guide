@@ -1,0 +1,12 @@
+{
+  "day": 20,
+  "date": "2025-11-20",
+  "topic": "Research Ethics, Plagiarism, Self-Plagiarism & Similarity Detection (`difflib`)",
+  "commit_messages": [
+    "docs(Day-20): outline research ethics and similarity detection",
+    "feat(Day-20): add research_helper.py for research ethics and similarity detection",
+    "docs(Day-20): add checklists and templates for research ethics and similarity detection",
+    "chore(Day-20): add metadata and usage examples for research ethics and similarity detection",
+    "docs(Day-20): polish exercises and review research ethics and similarity detection"
+  ]
+}
