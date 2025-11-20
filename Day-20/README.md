@@ -61,3 +61,5 @@ print(difflib.SequenceMatcher(None, "edge cache", "edge caches").ratio())
 
 - Previous: Day 19 - Scientific Data Visualization Principles — Colorblind Palettes & Chart Integrity
 - Next: Day 21 - Authorship Criteria (CRediT Taxonomy), Conflicts of Interest & AI Disclosure
+
+> Revision note (2025-11-20, pass 1): clarified wording and examples.
