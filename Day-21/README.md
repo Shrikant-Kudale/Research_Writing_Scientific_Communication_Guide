@@ -63,3 +63,5 @@ print(json.dumps({"A.S.": ["Software"]}))
 
 - Previous: Day 20 - Research Ethics, Plagiarism, Self-Plagiarism & Similarity Detection (`difflib`)
 - Next: Day 22 - Bibliometric Indicators — Impact Factor, h-index, i10-index & CiteScore Calculator
+
+> Revision note (2025-11-21, pass 1): clarified wording and examples.
