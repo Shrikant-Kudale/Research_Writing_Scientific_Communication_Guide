@@ -1,0 +1,12 @@
+{
+  "day": 21,
+  "date": "2025-11-21",
+  "topic": "Authorship Criteria (CRediT Taxonomy), Conflicts of Interest & AI Disclosure",
+  "commit_messages": [
+    "docs(Day-21): outline authorship, CRediT and AI disclosure",
+    "feat(Day-21): add research_helper.py for authorship, CRediT and AI disclosure",
+    "docs(Day-21): add checklists and templates for authorship, CRediT and AI disclosure",
+    "chore(Day-21): add metadata and usage examples for authorship, CRediT and AI disclosure",
+    "docs(Day-21): polish exercises and review authorship, CRediT and AI disclosure"
+  ]
+}
