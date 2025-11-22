@@ -65,3 +65,5 @@ print(st.median([10, 8, 5, 4, 3]))
 > Revision note (2025-11-22, pass 2): tightened the checklist and exercises.
 
 > Revision note (2025-11-22, pass 3): added a usage reminder for the helper script.
+
+> Revision note (2025-11-22, pass 4): proofread the guide and fixed small typos.
