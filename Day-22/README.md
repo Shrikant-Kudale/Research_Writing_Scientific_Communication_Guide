@@ -59,3 +59,5 @@ print(st.median([10, 8, 5, 4, 3]))
 
 - Previous: Day 21 - Authorship Criteria (CRediT Taxonomy), Conflicts of Interest & AI Disclosure
 - Next: Day 23 - Open Science — Preprints, FAIR Data Principles & GitHub Artifact Badges
+
+> Revision note (2025-11-22, pass 1): clarified wording and examples.
