@@ -1,0 +1,12 @@
+{
+  "day": 22,
+  "date": "2025-11-22",
+  "topic": "Bibliometric Indicators — Impact Factor, h-index, i10-index & CiteScore Calculator",
+  "commit_messages": [
+    "docs(Day-22): outline bibliometric indicators",
+    "feat(Day-22): add research_helper.py for bibliometric indicators",
+    "docs(Day-22): add checklists and templates for bibliometric indicators",
+    "chore(Day-22): add metadata and usage examples for bibliometric indicators",
+    "docs(Day-22): polish exercises and review bibliometric indicators"
+  ]
+}
