@@ -69,3 +69,5 @@ print(st.median([10, 8, 5, 4, 3]))
 > Revision note (2025-11-22, pass 4): proofread the guide and fixed small typos.
 
 > Revision note (2025-11-22, pass 5): improved the structure of the examples.
+
+> Revision note (2025-11-22, pass 6): re-read the day against the curriculum outline.
