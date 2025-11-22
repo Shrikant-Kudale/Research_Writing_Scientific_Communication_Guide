@@ -61,3 +61,5 @@ print(st.median([10, 8, 5, 4, 3]))
 - Next: Day 23 - Open Science — Preprints, FAIR Data Principles & GitHub Artifact Badges
 
 > Revision note (2025-11-22, pass 1): clarified wording and examples.
+
+> Revision note (2025-11-22, pass 2): tightened the checklist and exercises.
