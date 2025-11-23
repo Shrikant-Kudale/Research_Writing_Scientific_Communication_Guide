@@ -1,0 +1,12 @@
+{
+  "day": 23,
+  "date": "2025-11-23",
+  "topic": "Open Science — Preprints, FAIR Data Principles & GitHub Artifact Badges",
+  "commit_messages": [
+    "docs(Day-23): outline open science and FAIR data",
+    "feat(Day-23): add research_helper.py for open science and FAIR data",
+    "docs(Day-23): add checklists and templates for open science and FAIR data",
+    "chore(Day-23): add metadata and usage examples for open science and FAIR data",
+    "docs(Day-23): polish exercises and review open science and FAIR data"
+  ]
+}
