@@ -65,3 +65,5 @@ print(Path("README.md").exists())
 > Revision note (2025-11-23, pass 1): clarified wording and examples.
 
 > Revision note (2025-11-23, pass 2): tightened the checklist and exercises.
+
+> Revision note (2025-11-23, pass 3): added a usage reminder for the helper script.
