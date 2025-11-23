@@ -61,3 +61,5 @@ print(Path("README.md").exists())
 
 - Previous: Day 22 - Bibliometric Indicators — Impact Factor, h-index, i10-index & CiteScore Calculator
 - Next: Day 24 - Understanding Peer Review — Single-Blind, Double-Blind & Open Review
+
+> Revision note (2025-11-23, pass 1): clarified wording and examples.
