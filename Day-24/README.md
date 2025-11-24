@@ -70,3 +70,5 @@ print(st.mean([4, 3, 5]), st.stdev([4, 3, 5]))
 > Revision note (2025-11-24, pass 2): tightened the checklist and exercises.
 
 > Revision note (2025-11-24, pass 3): added a usage reminder for the helper script.
+
+> Revision note (2025-11-24, pass 4): proofread the guide and fixed small typos.
