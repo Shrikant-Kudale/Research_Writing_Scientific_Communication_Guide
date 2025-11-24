@@ -1,0 +1,12 @@
+{
+  "day": 24,
+  "date": "2025-11-24",
+  "topic": "Understanding Peer Review — Single-Blind, Double-Blind & Open Review",
+  "commit_messages": [
+    "docs(Day-24): outline understanding peer review",
+    "feat(Day-24): add research_helper.py for understanding peer review",
+    "docs(Day-24): add checklists and templates for understanding peer review",
+    "chore(Day-24): add metadata and usage examples for understanding peer review",
+    "docs(Day-24): polish exercises and review understanding peer review"
+  ]
+}
