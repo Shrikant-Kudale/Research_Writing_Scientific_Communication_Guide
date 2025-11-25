@@ -1,0 +1,12 @@
+{
+  "day": 25,
+  "date": "2025-11-25",
+  "topic": "Writing Constructive Rebuttal Letters & Reviewer Response Matrices",
+  "commit_messages": [
+    "docs(Day-25): outline rebuttal letters and response matrices",
+    "feat(Day-25): add research_helper.py for rebuttal letters and response matrices",
+    "docs(Day-25): add checklists and templates for rebuttal letters and response matrices",
+    "chore(Day-25): add metadata and usage examples for rebuttal letters and response matrices",
+    "docs(Day-25): polish exercises and review rebuttal letters and response matrices"
+  ]
+}
