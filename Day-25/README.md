@@ -65,3 +65,5 @@ print(Counter(["done", "done", "open"]))
 > Revision note (2025-11-25, pass 2): tightened the checklist and exercises.
 
 > Revision note (2025-11-25, pass 3): added a usage reminder for the helper script.
+
+> Revision note (2025-11-25, pass 4): proofread the guide and fixed small typos.
