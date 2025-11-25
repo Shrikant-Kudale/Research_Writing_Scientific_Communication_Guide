@@ -59,3 +59,5 @@ print(Counter(["done", "done", "open"]))
 
 - Previous: Day 24 - Understanding Peer Review — Single-Blind, Double-Blind & Open Review
 - Next: Day 26 - Designing High-Impact Conference Posters (Layout, Typography & Visual Hierarchy)
+
+> Revision note (2025-11-25, pass 1): clarified wording and examples.
