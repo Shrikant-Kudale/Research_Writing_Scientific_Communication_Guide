@@ -1,0 +1,12 @@
+{
+  "day": 26,
+  "date": "2025-11-26",
+  "topic": "Designing High-Impact Conference Posters (Layout, Typography & Visual Hierarchy)",
+  "commit_messages": [
+    "docs(Day-26): outline conference poster design",
+    "feat(Day-26): add research_helper.py for conference poster design",
+    "docs(Day-26): add checklists and templates for conference poster design",
+    "chore(Day-26): add metadata and usage examples for conference poster design",
+    "docs(Day-26): polish exercises and review conference poster design"
+  ]
+}
