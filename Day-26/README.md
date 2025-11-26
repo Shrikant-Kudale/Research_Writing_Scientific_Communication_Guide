@@ -62,3 +62,5 @@ print(json.dumps(spec))
 
 - Previous: Day 25 - Writing Constructive Rebuttal Letters & Reviewer Response Matrices
 - Next: Day 27 - Delivering a 10-Minute Conference Presentation & Handling Q&A
+
+> Revision note (2025-11-26, pass 1): clarified wording and examples.
