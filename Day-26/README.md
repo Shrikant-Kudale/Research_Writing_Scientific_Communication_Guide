@@ -64,3 +64,5 @@ print(json.dumps(spec))
 - Next: Day 27 - Delivering a 10-Minute Conference Presentation & Handling Q&A
 
 > Revision note (2025-11-26, pass 1): clarified wording and examples.
+
+> Revision note (2025-11-26, pass 2): tightened the checklist and exercises.
