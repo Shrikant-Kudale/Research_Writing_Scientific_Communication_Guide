@@ -71,3 +71,5 @@ print(st.mean([9.5, 10.2, 9.8]))
 > Revision note (2025-11-27, pass 3): added a usage reminder for the helper script.
 
 > Revision note (2025-11-27, pass 4): proofread the guide and fixed small typos.
+
+> Revision note (2025-11-27, pass 5): improved the structure of the examples.
