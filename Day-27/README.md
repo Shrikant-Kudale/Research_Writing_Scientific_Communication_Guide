@@ -63,3 +63,5 @@ print(st.mean([9.5, 10.2, 9.8]))
 
 - Previous: Day 26 - Designing High-Impact Conference Posters (Layout, Typography & Visual Hierarchy)
 - Next: Day 28 - Writing Grant Proposals, Problem Statements & Project Budgets
+
+> Revision note (2025-11-27, pass 1): clarified wording and examples.
