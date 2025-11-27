@@ -1,0 +1,12 @@
+{
+  "day": 27,
+  "date": "2025-11-27",
+  "topic": "Delivering a 10-Minute Conference Presentation & Handling Q&A",
+  "commit_messages": [
+    "docs(Day-27): outline conference presentation and Q&A",
+    "feat(Day-27): add research_helper.py for conference presentation and Q&A",
+    "docs(Day-27): add checklists and templates for conference presentation and Q&A",
+    "chore(Day-27): add metadata and usage examples for conference presentation and Q&A",
+    "docs(Day-27): polish exercises and review conference presentation and Q&A"
+  ]
+}
