@@ -73,3 +73,5 @@ print(st.mean([9.5, 10.2, 9.8]))
 > Revision note (2025-11-27, pass 4): proofread the guide and fixed small typos.
 
 > Revision note (2025-11-27, pass 5): improved the structure of the examples.
+
+> Revision note (2025-11-27, pass 6): re-read the day against the curriculum outline.
