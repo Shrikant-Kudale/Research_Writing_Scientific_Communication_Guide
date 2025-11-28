@@ -1,0 +1,12 @@
+{
+  "day": 28,
+  "date": "2025-11-28",
+  "topic": "Writing Grant Proposals, Problem Statements & Project Budgets",
+  "commit_messages": [
+    "docs(Day-28): outline grant proposals and budgets",
+    "feat(Day-28): add research_helper.py for grant proposals and budgets",
+    "docs(Day-28): add checklists and templates for grant proposals and budgets",
+    "chore(Day-28): add metadata and usage examples for grant proposals and budgets",
+    "docs(Day-28): polish exercises and review grant proposals and budgets"
+  ]
+}
