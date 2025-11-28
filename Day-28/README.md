@@ -64,3 +64,5 @@ print(list(csv.reader(io.StringIO("item,cost\nGPU,2400"))))
 > Revision note (2025-11-28, pass 1): clarified wording and examples.
 
 > Revision note (2025-11-28, pass 2): tightened the checklist and exercises.
+
+> Revision note (2025-11-28, pass 3): added a usage reminder for the helper script.
