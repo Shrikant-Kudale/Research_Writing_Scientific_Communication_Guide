@@ -62,3 +62,5 @@ print(list(csv.reader(io.StringIO("item,cost\nGPU,2400"))))
 - Next: Day 29 - Technical Documentation — Writing Clear READMEs, RFCs & Architecture Decision Records
 
 > Revision note (2025-11-28, pass 1): clarified wording and examples.
+
+> Revision note (2025-11-28, pass 2): tightened the checklist and exercises.
