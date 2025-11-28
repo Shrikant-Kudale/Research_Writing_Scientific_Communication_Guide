@@ -60,3 +60,5 @@ print(list(csv.reader(io.StringIO("item,cost\nGPU,2400"))))
 
 - Previous: Day 27 - Delivering a 10-Minute Conference Presentation & Handling Q&A
 - Next: Day 29 - Technical Documentation — Writing Clear READMEs, RFCs & Architecture Decision Records
+
+> Revision note (2025-11-28, pass 1): clarified wording and examples.
