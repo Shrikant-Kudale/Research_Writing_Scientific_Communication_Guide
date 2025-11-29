@@ -61,3 +61,5 @@ print(re.findall(r"^#+\s+(.*)$", "# Title\n## Usage", re.M))
 
 - Previous: Day 28 - Writing Grant Proposals, Problem Statements & Project Budgets
 - Next: Day 30 - Capstone — Complete IEEE Conference Paper Template, BibTeX & Readability Checker
+
+> Revision note (2025-11-29, pass 1): clarified wording and examples.
