@@ -1,0 +1,12 @@
+{
+  "day": 29,
+  "date": "2025-11-29",
+  "topic": "Technical Documentation — Writing Clear READMEs, RFCs & Architecture Decision Records",
+  "commit_messages": [
+    "docs(Day-29): outline technical documentation, READMEs and ADRs",
+    "feat(Day-29): add research_helper.py for technical documentation, READMEs and ADRs",
+    "docs(Day-29): add checklists and templates for technical documentation, READMEs and ADRs",
+    "chore(Day-29): add metadata and usage examples for technical documentation, READMEs and ADRs",
+    "docs(Day-29): polish exercises and review technical documentation, READMEs and ADRs"
+  ]
+}
