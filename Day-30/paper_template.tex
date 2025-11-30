@@ -1,0 +1,59 @@
+% Capstone IEEE conference paper template
+% Build: pdflatex paper_template && bibtex paper_template && pdflatex paper_template (x2)
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,graphicx,booktabs,cite}
+
+\begin{document}
+\title{Lightweight Edge Caching with Popularity Prediction: Evidence from Three Traces}
+\author{\IEEEauthorblockN{Student Name}
+\IEEEauthorblockA{Department of Engineering, University\\Email: student@example.edu}}
+\maketitle
+
+\begin{abstract}
+Edge caching reduces latency but depends on accurate popularity estimates. We propose a
+lightweight predictor and evaluate it on three public traces. The predictor raises the hit
+rate by 12\% over LRU while using 5\% of the memory of a neural baseline. Code and data
+are publicly archived.
+\end{abstract}
+
+\begin{IEEEkeywords}
+edge caching, popularity prediction, reproducibility, scientific writing
+\end{IEEEkeywords}
+
+\section{Introduction}\label{sec:intro}
+Video traffic dominates networks \cite{keshav2007read}. However, few lightweight methods exist
+for resource-limited edge nodes. This paper makes three contributions: (1) a predictor,
+(2) a reproducible evaluation, and (3) an open artifact. Section~\ref{sec:methods}
+describes the method.
+
+\section{Methods}\label{sec:methods}
+We describe datasets, preprocessing, the predictor and the baselines. All seeds, versions and
+hardware are listed so the study can be repeated.
+
+\section{Results}\label{sec:results}
+\begin{table}[t]\centering
+\caption{Hit rate (\%), mean over 10 runs. Higher is better.}\label{tab:hit}
+\begin{tabular}{lcc}
+\toprule
+Method & Trace A & Trace B \\
+\midrule
+LRU & 61.2 & 58.4 \\
+Ours & \textbf{68.7} & \textbf{65.9} \\
+\bottomrule
+\end{tabular}
+\end{table}
+Table~\ref{tab:hit} shows that our method outperforms LRU on both traces.
+
+\section{Discussion}\label{sec:discussion}
+The results suggest that simple frequency features capture most predictable popularity. A limitation
+is the use of three traces from one region; future work will test other workloads.
+
+\section{Conclusion}
+We presented a lightweight predictor and a reproducible study of its benefits.
+
+\section*{Acknowledgment}
+The authors thank the lab members who reviewed the draft.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}
