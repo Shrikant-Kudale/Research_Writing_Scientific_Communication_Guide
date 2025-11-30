@@ -1,0 +1,12 @@
+{
+  "day": 30,
+  "date": "2025-11-30",
+  "topic": "Capstone — Complete IEEE Conference Paper Template, BibTeX & Readability Checker",
+  "commit_messages": [
+    "docs(Day-30): outline capstone IEEE paper template and readability checker",
+    "feat(Day-30): add research_helper.py for capstone IEEE paper template and readability checker",
+    "docs(Day-30): add checklists and templates for capstone IEEE paper template and readability checker",
+    "chore(Day-30): add metadata and usage examples for capstone IEEE paper template and readability checker",
+    "docs(Day-30): polish exercises and review capstone IEEE paper template and readability checker"
+  ]
+}
