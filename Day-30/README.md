@@ -63,3 +63,5 @@ print(difflib.get_close_matches("Resutls", ["Results", "Methods"]))
 
 - Previous: Day 29 - Technical Documentation — Writing Clear READMEs, RFCs & Architecture Decision Records
 - Next: (end of the guide - revise and submit!)
+
+> Revision note (2025-11-30, pass 1): clarified wording and examples.
