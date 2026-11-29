@@ -7,8 +7,6 @@ A 30-day, undergraduate-level guide to academic research, technical writing and 
 
 - `Day-01/` ... `Day-30/`: `README.md` (rules, checklists, templates, exercises), `research_helper.py`
   (35-80 lines, standard library only) and `metadata.json`; some days add `.tex` / `.bib` templates.
-- `repo_metadata.json`: overview of the whole schedule.
-- `backdate_commit_pipeline.py`: interactive script that builds a day-by-day Git history for this study schedule.
 
 ## How to use
 
