@@ -51,18 +51,3 @@ A 30-day, undergraduate-level guide to academic research, technical writing and 
 | 29 | 2025-11-29 | [Technical Documentation — Writing Clear READMEs, RFCs & Architecture Decision Records](Day-29/README.md) |
 | 30 | 2025-11-30 | [Capstone — Complete IEEE Conference Paper Template, BibTeX & Readability Checker](Day-30/README.md) |
 
-## Building the Git history
-
-```bash
-python backdate_commit_pipeline.py
-```
-
-The script initialises Git if needed, asks for your empty GitHub repository URL and the minimum and maximum
-number of commits per day (defaults 2 and 5), then creates commits whose author and committer dates follow the
-November 2025 schedule (`+05:30`). It finally asks `Push all commits to origin main now? [y/N]`.
-Note that these timestamps are set manually; use them to organise your own study log honestly, and do not
-present them as a real day-by-day activity record where that would mislead others.
-
-## Requirements
-
-Python 3.8+, Git, and a LaTeX distribution (TeX Live or MiKTeX) for the `.tex` templates.
